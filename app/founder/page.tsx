@@ -96,7 +96,7 @@ export default function FounderPage() {
       {/* ---------------- hero ---------------- */}
       <section className="border-b-4 border-maroon bg-ink py-14 sm:py-20">
         <Container>
-          <div className="grid items-end gap-10 lg:grid-cols-[0.78fr_1.22fr] lg:gap-16">
+          <div className="grid min-w-0 items-end gap-10 lg:grid-cols-[minmax(0,0.78fr)_minmax(0,1.22fr)] lg:gap-16">
             <Image
               src={img.founderPortrait.src}
               alt="Dr. Bharat Ola, photographed in front of an open book backdrop"
@@ -104,7 +104,7 @@ export default function FounderPage() {
               height={img.founderPortrait.height}
               priority
               sizes="(min-width: 1024px) 34vw, 90vw"
-              className="max-w-sm border border-white/10 object-cover"
+              className="aspect-[4/5] w-full max-w-sm border border-white/10 object-cover object-[50%_18%]"
             />
             <div>
               <span className="eyebrow block text-saffron-light">
@@ -260,7 +260,7 @@ export default function FounderPage() {
                   width={img.founderFormal.width}
                   height={img.founderFormal.height}
                   sizes="300px"
-                  className="w-full border border-rule object-cover"
+                  className="aspect-[4/5] w-full border border-rule object-cover object-[50%_18%]"
                 />
                 <p className="mt-3 text-sm text-ink-soft">
                   Dr. Bharat Ola, Nohar.
@@ -402,27 +402,27 @@ export default function FounderPage() {
         <Container>
           <h2 className="font-display text-3xl font-bold">Photographs</h2>
           <div className="mt-9 grid gap-6 sm:grid-cols-2">
-            <figure>
+            <figure className="flex flex-col">
               <Image
                 src={img.founderPortrait.src}
                 alt="Dr. Bharat Ola smiling, with an open book backdrop behind him"
                 width={img.founderPortrait.width}
                 height={img.founderPortrait.height}
                 sizes="(min-width: 640px) 45vw, 90vw"
-                className="w-full border border-rule object-cover"
+                className="aspect-[4/5] w-full border border-rule object-cover object-[50%_20%]"
               />
               <figcaption className="mt-2.5 text-sm text-ink-soft">
                 At a literary gathering, Nohar.
               </figcaption>
             </figure>
-            <figure>
+            <figure className="flex flex-col">
               <Image
                 src={img.founderFormal.src}
                 alt="Dr. Bharat Ola in a maroon checked jacket, standing outdoors"
                 width={img.founderFormal.width}
                 height={img.founderFormal.height}
                 sizes="(min-width: 640px) 45vw, 90vw"
-                className="w-full border border-rule object-cover"
+                className="aspect-[4/5] w-full border border-rule object-cover object-[50%_20%]"
               />
               <figcaption className="mt-2.5 text-sm text-ink-soft">
                 Dr. Bharat Ola.

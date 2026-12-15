@@ -174,7 +174,7 @@ export default function UjaasPage() {
               width={img.studentWriting.width}
               height={img.studentWriting.height}
               alt="A student practicing handwriting at Ujaas Special Academy"
-              className="h-full max-h-[520px] w-full object-cover"
+              className="aspect-[4/5] max-h-[520px] w-full object-cover object-[50%_30%]"
             />
           </div>
         </Container>
@@ -222,7 +222,7 @@ export default function UjaasPage() {
                   width={item.img.width}
                   height={item.img.height}
                   alt={item.alt}
-                  className="aspect-[4/5] h-full w-full object-cover"
+                  className="aspect-[4/3] h-full w-full object-cover object-[50%_38%]"
                 />
               </div>
             ))}
@@ -233,8 +233,8 @@ export default function UjaasPage() {
       {/* Vocational highlight */}
       <section className="pb-20 sm:pb-24">
         <Container>
-          <div className="grid items-center gap-10 bg-saffron/10 p-8 sm:p-12 lg:grid-cols-[1fr_1.3fr]">
-            <div className="flex h-14 w-14 items-center justify-center bg-saffron text-ink">
+          <div className="grid items-start gap-6 bg-saffron/10 p-8 sm:p-12 sm:grid-cols-[auto_minmax(0,1fr)] sm:gap-8">
+            <div className="flex h-14 w-14 shrink-0 items-center justify-center bg-saffron text-ink">
               <BriefcaseIcon className="h-7 w-7" />
             </div>
             <div>

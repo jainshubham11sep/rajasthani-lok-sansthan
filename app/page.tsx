@@ -17,7 +17,7 @@ export default function Home() {
     <>
       {/* Hero */}
       <section className="bg-grain relative overflow-hidden border-b border-ink/10">
-        <Container className="grid items-center gap-12 py-16 lg:grid-cols-[1.1fr_1fr] lg:py-24">
+        <Container className="grid items-center gap-12 py-16 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:py-24">
           <div>
             <SectionTag>Est. 2007 &middot; Nohar, Rajasthan</SectionTag>
             <h1 className="mt-6 text-balance font-display text-4xl font-semibold leading-[1.08] text-ink sm:text-5xl lg:text-6xl">
@@ -82,7 +82,7 @@ export default function Home() {
                 width={img.classroomGroup.width}
                 height={img.classroomGroup.height}
                 alt="Children and teachers at Ujaas Special Academy in a classroom session in Nohar"
-                className="h-full w-full object-cover"
+                className="aspect-[4/3] w-full object-cover object-center"
                 priority
               />
             </div>
@@ -142,7 +142,7 @@ export default function Home() {
                 width={img.physiotherapySession.width}
                 height={img.physiotherapySession.height}
                 alt="A therapist guiding a child through a physiotherapy exercise at Ujaas Special Academy"
-                className="h-full max-h-[480px] w-full object-cover"
+                className="aspect-[4/3] w-full object-cover object-center"
               />
             </div>
           </div>
@@ -186,7 +186,7 @@ export default function Home() {
 
       {/* Stats + quote */}
       <section className="py-20 sm:py-24">
-        <Container className="grid gap-12 lg:grid-cols-[1fr_1.2fr] lg:items-center">
+        <Container className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:items-center">
           <div className="bg-ink p-10 text-paper">
             <div className="grid grid-cols-2 gap-8">
               <StatItem value="2007" label="Year founded" />

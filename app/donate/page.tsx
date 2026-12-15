@@ -51,7 +51,7 @@ export default function DonatePage() {
       />
 
       <section className="py-20 sm:py-24">
-        <Container className="grid gap-12 lg:grid-cols-[1fr_1.1fr] lg:items-start">
+        <Container className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:items-start">
           <div>
             <SectionTag>Give Online</SectionTag>
             <h2 className="mt-5 font-display text-2xl font-semibold text-ink sm:text-3xl">
@@ -89,28 +89,28 @@ export default function DonatePage() {
               </dl>
             </div>
 
-            <div className="border border-rule bg-cream-dark/60 p-8">
+            <div className="border border-rule bg-cream-dark/60 p-6 sm:p-8">
               <h3 className="font-display text-lg font-semibold text-ink">
                 Have questions about donating?
               </h3>
               <div className="mt-4 space-y-3 text-sm text-ink-soft">
                 <a
                   href={`mailto:${site.email}`}
-                  className="flex items-center gap-3 hover:text-ink"
+                  className="flex items-start gap-3 hover:text-ink"
                 >
-                  <MailIcon className="h-5 w-5 text-maroon" />
-                  {site.email}
+                  <MailIcon className="mt-0.5 h-5 w-5 shrink-0 text-maroon" />
+                  <span className="min-w-0 break-all">{site.email}</span>
                 </a>
                 <a
                   href={`tel:${site.phoneHref}`}
-                  className="flex items-center gap-3 hover:text-ink"
+                  className="flex items-start gap-3 hover:text-ink"
                 >
-                  <PhoneIcon className="h-5 w-5 text-maroon" />
-                  {site.phone}
+                  <PhoneIcon className="mt-0.5 h-5 w-5 shrink-0 text-maroon" />
+                  <span className="min-w-0 break-words">{site.phone}</span>
                 </a>
-                <div className="flex items-center gap-3">
-                  <MapPinIcon className="h-5 w-5 text-maroon" />
-                  {site.address}
+                <div className="flex items-start gap-3">
+                  <MapPinIcon className="mt-0.5 h-5 w-5 shrink-0 text-maroon" />
+                  <span className="min-w-0 break-words">{site.address}</span>
                 </div>
               </div>
             </div>
@@ -150,9 +150,9 @@ export default function DonatePage() {
 
 function Row({ label, value }: { label: string; value: string }) {
   return (
-    <div className="flex items-center justify-between gap-4 border-b border-ink/10 pb-3">
-      <dt className="text-ink-soft">{label}</dt>
-      <dd className="font-semibold text-ink">{value}</dd>
+    <div className="flex flex-col gap-1 border-b border-rule pb-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
+      <dt className="shrink-0 text-ink-soft">{label}</dt>
+      <dd className="font-semibold break-words text-ink sm:text-right">{value}</dd>
     </div>
   );
 }

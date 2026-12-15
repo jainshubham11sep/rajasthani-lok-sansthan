@@ -124,7 +124,7 @@ export default function AboutPage() {
               width={img.birthday4.width}
               height={img.birthday4.height}
               alt="Community members and children celebrating together at a Rajasthani Lok Sansthan event"
-              className="h-full w-full object-cover"
+              className="aspect-[4/3] w-full object-cover object-center"
             />
           </div>
         </Container>

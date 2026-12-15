@@ -79,7 +79,7 @@ export default function SansthanPage() {
               width={img.birthday2.width}
               height={img.birthday2.height}
               alt="Community members and children gathered for a Rajasthani Lok Sansthan event in Nohar"
-              className="h-full w-full object-cover"
+              className="aspect-[4/3] w-full object-cover object-center"
             />
           </div>
           <div className="order-1 lg:order-2">
@@ -137,7 +137,7 @@ export default function SansthanPage() {
               width={img.speechTherapySession.width}
               height={img.speechTherapySession.height}
               alt="A speech therapy session for a student at Ujaas Special Academy"
-              className="h-full max-h-[480px] w-full object-cover"
+              className="aspect-[4/3] w-full object-cover object-center"
             />
           </div>
         </Container>

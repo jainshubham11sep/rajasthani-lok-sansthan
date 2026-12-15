@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-2">
             <span className="flex items-center gap-3">
-              <Image src="/logo-rls.svg" alt="" width={44} height={44} className="h-11 w-11" />
+              <Image src="/logo-rls-light.svg" alt="" width={44} height={44} className="h-11 w-11 shrink-0" />
               <span className="font-display text-lg font-bold text-paper">
                 Rajasthani Lok Sansthan
               </span>

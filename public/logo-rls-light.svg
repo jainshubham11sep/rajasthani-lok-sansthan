@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Rajasthani Lok Sansthan emblem">
+  <circle cx="60" cy="60" r="57" fill="none" stroke="#d4a44e" stroke-width="2"/>
+  <circle cx="60" cy="60" r="51" fill="none" stroke="#d4a44e" stroke-width="0.8" opacity="0.6"/>
+  <!-- open book -->
+  <path d="M26 74 C40 64 52 64 60 70 C68 64 80 64 94 74" fill="none" stroke="#faf7f2" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M26 74 L26 56 C40 46 52 46 60 52 L60 70" fill="none" stroke="#faf7f2" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M94 74 L94 56 C80 46 68 46 60 52 L60 70" fill="none" stroke="#faf7f2" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M60 52 L60 70" stroke="#faf7f2" stroke-width="2"/>
+  <path d="M33 58 L52 54 M33 64 L52 60 M68 54 L87 58 M68 60 L87 64" stroke="#d4a44e" stroke-width="1.4" stroke-linecap="round"/>
+  <!-- flame of learning -->
+  <path d="M60 44 C54 38 56 31 60 25 C64 31 66 38 60 44 Z" fill="#d4a44e"/>
+  <path d="M60 41 C57.5 37.5 58.5 34 60 31 C61.5 34 62.5 37.5 60 41 Z" fill="#faf7f2"/>
+  <!-- base lines -->
+  <path d="M34 82 L86 82" stroke="#d4a44e" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M44 87 L76 87" stroke="#d4a44e" stroke-width="1" stroke-linecap="round" opacity="0.7"/>
+  <text x="60" y="99" text-anchor="middle" font-family="Georgia, serif" font-size="9" letter-spacing="2.4" fill="#d4a44e">NOHAR</text>
+</svg>

@@ -33,7 +33,8 @@ export default function Navbar() {
               alt=""
               width={46}
               height={46}
-              className="h-11 w-11"
+              priority
+              className="h-11 w-11 shrink-0"
             />
             <span className="leading-tight">
               <span className="block font-display text-base font-bold text-ink sm:text-lg">
