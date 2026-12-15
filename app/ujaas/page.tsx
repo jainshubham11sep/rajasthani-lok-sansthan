@@ -168,7 +168,7 @@ export default function UjaasPage() {
               community awareness programs.
             </p>
           </div>
-          <div className="overflow-hidden rounded-[2rem] border border-ink/10">
+          <div className="overflow-hidden border border-rule">
             <Image
               src={img.studentWriting.src}
               width={img.studentWriting.width}
@@ -215,7 +215,7 @@ export default function UjaasPage() {
             ].map((item) => (
               <div
                 key={item.img.src}
-                className="overflow-hidden rounded-2xl border border-ink/10"
+                className="overflow-hidden border border-rule"
               >
                 <Image
                   src={item.img.src}
@@ -233,8 +233,8 @@ export default function UjaasPage() {
       {/* Vocational highlight */}
       <section className="pb-20 sm:pb-24">
         <Container>
-          <div className="grid items-center gap-10 rounded-3xl bg-saffron/10 p-8 sm:p-12 lg:grid-cols-[1fr_1.3fr]">
-            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-saffron text-ink">
+          <div className="grid items-center gap-10 bg-saffron/10 p-8 sm:p-12 lg:grid-cols-[1fr_1.3fr]">
+            <div className="flex h-14 w-14 items-center justify-center bg-saffron text-ink">
               <BriefcaseIcon className="h-7 w-7" />
             </div>
             <div>
@@ -263,7 +263,7 @@ export default function UjaasPage() {
             {testimonials.map((t) => (
               <figure
                 key={t.name}
-                className="rounded-2xl border border-paper/10 bg-paper/5 p-7"
+                className="border border-paper/10 bg-paper/5 p-7"
               >
                 <blockquote className="text-balance leading-relaxed text-paper/90">
                   &ldquo;{t.quote}&rdquo;
@@ -282,7 +282,7 @@ export default function UjaasPage() {
       <section className="py-20 sm:py-24">
         <Container className="grid gap-12 lg:grid-cols-2">
           <div>
-            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-teal/10 text-teal">
+            <div className="flex h-12 w-12 items-center justify-center bg-teal/10 text-teal">
               <BuildingIcon />
             </div>
             <h2 className="mt-5 font-display text-3xl font-semibold text-ink">
@@ -295,7 +295,7 @@ export default function UjaasPage() {
             </p>
             <Link
               href="/donate"
-              className="mt-6 inline-flex items-center gap-2 rounded-full bg-teal px-6 py-3 text-sm font-semibold text-paper transition hover:bg-teal-dark"
+              className="mt-6 inline-flex items-center gap-2 bg-teal px-6 py-3 text-sm font-semibold text-paper transition hover:bg-teal-dark"
             >
               Help Us Get There
               <ArrowRightIcon />
@@ -305,7 +305,7 @@ export default function UjaasPage() {
             {futurePlans.map((plan) => (
               <li
                 key={plan}
-                className="flex items-start gap-3 rounded-xl border border-ink/10 bg-paper p-4"
+                className="flex items-start gap-3 border border-rule bg-paper p-4"
               >
                 <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-teal" />
                 <span className="text-sm text-ink-soft">{plan}</span>

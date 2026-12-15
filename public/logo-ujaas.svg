@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Ujaas Special Academy emblem">
+  <circle cx="60" cy="62" r="26" fill="none" stroke="#b07d2b" stroke-width="2.2"/>
+  <g stroke="#b07d2b" stroke-width="2.2" stroke-linecap="round">
+    <path d="M60 24 L60 14"/><path d="M60 110 L60 100"/>
+    <path d="M98 62 L108 62"/><path d="M22 62 L12 62"/>
+    <path d="M87 35 L94 28"/><path d="M33 89 L26 96"/>
+    <path d="M87 89 L94 96"/><path d="M33 35 L26 28"/>
+  </g>
+  <!-- two figures, inclusion -->
+  <circle cx="52" cy="54" r="5" fill="#7a2231"/>
+  <path d="M43 76 C43 66 47 62 52 62 C57 62 61 66 61 76 Z" fill="#7a2231"/>
+  <circle cx="69" cy="57" r="4.2" fill="#1d1a17"/>
+  <path d="M61.5 76 C61.5 68 64.5 64.5 69 64.5 C73.5 64.5 76.5 68 76.5 76 Z" fill="#1d1a17"/>
+</svg>

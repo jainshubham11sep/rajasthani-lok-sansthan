@@ -26,7 +26,7 @@ export default function SansthanPage() {
       <section className="py-20 sm:py-24">
         <Container className="grid items-center gap-12 lg:grid-cols-2">
           <div>
-            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-saffron/15 text-saffron-dark">
+            <div className="flex h-12 w-12 items-center justify-center bg-saffron/15 text-saffron-dark">
               <BookIcon />
             </div>
             <h2 className="mt-5 font-display text-3xl font-semibold text-ink">
@@ -52,7 +52,7 @@ export default function SansthanPage() {
               <ArrowRightIcon />
             </Link>
           </div>
-          <div className="rounded-2xl border border-ink/10 bg-cream-dark/60 p-8 sm:p-10">
+          <div className="border border-rule bg-cream-dark/60 p-8 sm:p-10">
             <ul className="space-y-4">
               {[
                 "Literary gatherings & poetry recitations",
@@ -73,7 +73,7 @@ export default function SansthanPage() {
       {/* Art & Culture */}
       <section className="border-y border-ink/10 bg-cream-dark/60 py-20 sm:py-24">
         <Container className="grid items-center gap-12 lg:grid-cols-2">
-          <div className="order-2 overflow-hidden rounded-[2rem] border border-ink/10 lg:order-1">
+          <div className="order-2 overflow-hidden border border-rule lg:order-1">
             <Image
               src={img.birthday2.src}
               width={img.birthday2.width}
@@ -83,7 +83,7 @@ export default function SansthanPage() {
             />
           </div>
           <div className="order-1 lg:order-2">
-            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-maroon/10 text-maroon">
+            <div className="flex h-12 w-12 items-center justify-center bg-maroon/10 text-maroon">
               <PaletteIcon />
             </div>
             <h2 className="mt-5 font-display text-3xl font-semibold text-ink">
@@ -107,7 +107,7 @@ export default function SansthanPage() {
       <section className="py-20 sm:py-24">
         <Container className="grid items-center gap-12 lg:grid-cols-2">
           <div>
-            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-teal/10 text-teal">
+            <div className="flex h-12 w-12 items-center justify-center bg-teal/10 text-teal">
               <HeartIcon />
             </div>
             <h2 className="mt-5 font-display text-3xl font-semibold text-ink">
@@ -131,7 +131,7 @@ export default function SansthanPage() {
               <ArrowRightIcon />
             </Link>
           </div>
-          <div className="overflow-hidden rounded-[2rem] border border-ink/10">
+          <div className="overflow-hidden border border-rule">
             <Image
               src={img.speechTherapySession.src}
               width={img.speechTherapySession.width}

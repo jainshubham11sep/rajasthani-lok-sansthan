@@ -118,7 +118,7 @@ export default function AboutPage() {
               </p>
             </div>
           </div>
-          <div className="overflow-hidden rounded-[2rem] border border-ink/10 shadow-lg shadow-ink/5">
+          <div className="overflow-hidden border border-rule">
             <Image
               src={img.birthday4.src}
               width={img.birthday4.width}
@@ -143,9 +143,9 @@ export default function AboutPage() {
             {focusAreas.map((area) => (
               <div
                 key={area.title}
-                className="rounded-2xl border border-ink/10 bg-paper p-6"
+                className="border border-rule bg-paper p-6"
               >
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-maroon/10 text-maroon">
+                <div className="flex h-11 w-11 items-center justify-center bg-maroon/10 text-maroon">
                   {area.icon}
                 </div>
                 <h3 className="mt-4 font-display text-lg font-semibold text-ink">
@@ -197,7 +197,7 @@ export default function AboutPage() {
             {team.map((person) => (
               <div
                 key={person.name}
-                className="rounded-2xl border border-paper/10 bg-paper/5 p-7"
+                className="border border-paper/10 bg-paper/5 p-7"
               >
                 <div className="flex h-14 w-14 items-center justify-center rounded-full bg-saffron font-display text-lg font-semibold text-ink">
                   {person.name
@@ -219,7 +219,7 @@ export default function AboutPage() {
       {/* Transparency */}
       <section className="py-20 sm:py-24">
         <Container>
-          <div className="rounded-3xl border border-ink/10 bg-paper p-8 sm:p-12">
+          <div className="border border-rule bg-paper p-8 sm:p-12">
             <SectionTag tone="teal">Transparency</SectionTag>
             <h2 className="mt-5 font-display text-2xl font-semibold text-ink sm:text-3xl">
               Registered, accountable and tax-exempt

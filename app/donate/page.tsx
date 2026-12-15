@@ -68,8 +68,8 @@ export default function DonatePage() {
           </div>
 
           <div className="space-y-6">
-            <div className="rounded-3xl border border-ink/10 bg-paper p-8">
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-maroon/10 text-maroon">
+            <div className="border border-rule bg-paper p-8">
+              <div className="flex h-12 w-12 items-center justify-center bg-maroon/10 text-maroon">
                 <BuildingIcon />
               </div>
               <h3 className="mt-4 font-display text-xl font-semibold text-ink">
@@ -89,7 +89,7 @@ export default function DonatePage() {
               </dl>
             </div>
 
-            <div className="rounded-3xl border border-ink/10 bg-cream-dark/60 p-8">
+            <div className="border border-rule bg-cream-dark/60 p-8">
               <h3 className="font-display text-lg font-semibold text-ink">
                 Have questions about donating?
               </h3>
@@ -128,9 +128,9 @@ export default function DonatePage() {
             {ways.map((way) => (
               <div
                 key={way.title}
-                className="rounded-2xl border border-ink/10 bg-paper p-6"
+                className="border border-rule bg-paper p-6"
               >
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-teal/10 text-teal">
+                <div className="flex h-11 w-11 items-center justify-center bg-teal/10 text-teal">
                   {way.icon}
                 </div>
                 <h3 className="mt-4 font-display text-lg font-semibold text-ink">

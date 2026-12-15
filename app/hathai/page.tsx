@@ -95,7 +95,7 @@ export default function HathaiPage() {
             {issues.map((issue) => (
               <div
                 key={issue.title}
-                className="flex flex-col rounded-2xl border border-ink/10 bg-paper p-6"
+                className="flex flex-col border border-rule bg-paper p-6"
               >
                 <span className="text-xs font-semibold uppercase tracking-wider text-saffron-dark">
                   {issue.period}
@@ -114,8 +114,8 @@ export default function HathaiPage() {
 
       <section className="py-20 sm:py-24">
         <Container>
-          <div className="flex flex-col items-start gap-6 rounded-3xl border border-ink/10 bg-paper p-8 sm:flex-row sm:items-center sm:p-10">
-            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-maroon/10 text-maroon">
+          <div className="flex flex-col items-start gap-6 border border-rule bg-paper p-8 sm:flex-row sm:items-center sm:p-10">
+            <div className="flex h-14 w-14 shrink-0 items-center justify-center bg-maroon/10 text-maroon">
               <MailIcon className="h-7 w-7" />
             </div>
             <div>

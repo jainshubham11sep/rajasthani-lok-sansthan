@@ -32,6 +32,7 @@ export const navLinks = [
   { href: "/sansthan", label: "Our Work" },
   { href: "/ujaas", label: "Ujaas Academy" },
   { href: "/hathai", label: "Hathai" },
+  { href: "/founder", label: "Founder" },
 ] as const;
 
 export const footerLegalLinks = [

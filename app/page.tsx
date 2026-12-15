@@ -34,13 +34,13 @@ export default function Home() {
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <Link
                 href="/donate"
-                className="rounded-full bg-maroon px-7 py-3.5 text-sm font-semibold text-paper shadow-sm shadow-maroon/20 transition hover:bg-maroon-dark"
+                className="bg-maroon px-7 py-3.5 text-sm font-semibold text-paper transition hover:bg-maroon-dark"
               >
                 Support Our Work
               </Link>
               <Link
                 href="/ujaas"
-                className="group flex items-center gap-2 rounded-full border border-ink/15 px-7 py-3.5 text-sm font-semibold text-ink transition hover:border-teal/40 hover:text-teal"
+                className="group flex items-center gap-2 border border-ink/15 px-7 py-3.5 text-sm font-semibold text-ink transition hover:border-teal/40 hover:text-teal"
               >
                 Meet Ujaas Academy
                 <ArrowRightIcon className="h-4 w-4 transition group-hover:translate-x-0.5" />
@@ -76,8 +76,7 @@ export default function Home() {
           </div>
 
           <div className="relative">
-            <div className="absolute -right-6 -top-6 h-full w-full rounded-[2rem] bg-saffron/25 sm:-right-8 sm:-top-8" />
-            <div className="relative overflow-hidden rounded-[2rem] border border-ink/10 shadow-xl shadow-ink/10">
+            <div className="relative overflow-hidden border border-rule">
               <Image
                 src={img.classroomGroup.src}
                 width={img.classroomGroup.width}
@@ -107,7 +106,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="mt-12 grid gap-6 md:grid-cols-3">
+          <div className="cellgrid mt-12 md:grid-cols-3">
             <PillarCard
               icon={<BookIcon />}
               title="Hathai Magazine"
@@ -137,7 +136,7 @@ export default function Home() {
       <section className="border-y border-ink/10 bg-teal-dark py-20 text-paper sm:py-24">
         <Container className="grid items-center gap-12 lg:grid-cols-2">
           <div className="relative order-2 lg:order-1">
-            <div className="overflow-hidden rounded-[2rem] border border-paper/15">
+            <div className="overflow-hidden border border-paper/20">
               <Image
                 src={img.physiotherapySession.src}
                 width={img.physiotherapySession.width}
@@ -176,7 +175,7 @@ export default function Home() {
             </ul>
             <Link
               href="/ujaas"
-              className="mt-8 inline-flex items-center gap-2 rounded-full bg-paper px-6 py-3 text-sm font-semibold text-teal-dark transition hover:bg-saffron-light"
+              className="mt-8 inline-flex items-center gap-2 bg-paper px-6 py-3 text-sm font-semibold text-teal-dark transition hover:bg-saffron-light"
             >
               Explore Ujaas Academy
               <ArrowRightIcon />
@@ -188,7 +187,7 @@ export default function Home() {
       {/* Stats + quote */}
       <section className="py-20 sm:py-24">
         <Container className="grid gap-12 lg:grid-cols-[1fr_1.2fr] lg:items-center">
-          <div className="rounded-3xl bg-ink p-10 text-paper">
+          <div className="bg-ink p-10 text-paper">
             <div className="grid grid-cols-2 gap-8">
               <StatItem value="2007" label="Year founded" />
               <StatItem value="2025" label="Ujaas NITI Aayog registered" />
@@ -238,7 +237,7 @@ export default function Home() {
               (image, i) => (
                 <div
                   key={image.src}
-                  className={`overflow-hidden rounded-2xl border border-ink/10 ${
+                  className={`overflow-hidden border border-rule ${
                     i === 3 ? "col-span-2 sm:col-span-1" : ""
                   }`}
                 >
@@ -274,30 +273,24 @@ function PillarCard({
   href: string;
   tone: "maroon" | "teal" | "saffron";
 }) {
-  const toneBg = {
-    maroon: "bg-maroon/10 text-maroon group-hover:bg-maroon",
-    teal: "bg-teal/10 text-teal group-hover:bg-teal",
-    saffron: "bg-saffron/15 text-saffron-dark group-hover:bg-saffron",
+  const toneText = {
+    maroon: "text-maroon",
+    teal: "text-teal",
+    saffron: "text-saffron-dark",
   }[tone];
 
   return (
     <Link
       href={href}
-      className="group flex flex-col rounded-2xl border border-ink/10 bg-paper p-7 transition hover:-translate-y-1 hover:shadow-lg hover:shadow-ink/5"
+      className="group flex flex-col bg-cream p-7 transition-colors hover:bg-cream-dark"
     >
-      <div
-        className={`flex h-12 w-12 items-center justify-center rounded-xl transition group-hover:text-paper ${toneBg}`}
-      >
-        {icon}
-      </div>
-      <h3 className="mt-5 font-display text-xl font-semibold text-ink">
-        {title}
-      </h3>
+      <div className={toneText}>{icon}</div>
+      <h3 className="mt-5 font-display text-xl font-bold text-ink">{title}</h3>
       <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-soft">
         {description}
       </p>
-      <span className="mt-5 flex items-center gap-1.5 text-sm font-semibold text-ink">
-        Learn more
+      <span className="mt-6 flex items-center gap-1.5 text-sm font-semibold text-maroon">
+        Read more
         <ArrowRightIcon className="h-4 w-4 transition group-hover:translate-x-1" />
       </span>
     </Link>

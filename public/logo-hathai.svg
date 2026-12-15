@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Hathai quarterly emblem">
+  <rect x="22" y="18" width="76" height="84" rx="3" fill="none" stroke="#1d1a17" stroke-width="2.4"/>
+  <path d="M22 34 L98 34" stroke="#1d1a17" stroke-width="2.4"/>
+  <text x="60" y="29" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="3" fill="#7a2231">HATHAI</text>
+  <g stroke="#b07d2b" stroke-width="2" stroke-linecap="round">
+    <path d="M34 48 L86 48"/><path d="M34 58 L86 58"/><path d="M34 68 L72 68"/>
+  </g>
+  <path d="M34 82 C44 74 54 74 60 80 C66 74 76 74 86 82" fill="none" stroke="#7a2231" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="60" cy="91" r="3" fill="#7a2231"/>
+</svg>

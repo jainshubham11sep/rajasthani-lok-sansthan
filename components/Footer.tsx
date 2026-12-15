@@ -1,23 +1,16 @@
+import Image from "next/image";
 import Link from "next/link";
 import { footerLegalLinks, navLinks, site } from "@/lib/site";
 
 export default function Footer() {
   return (
-    <footer className="mt-24 border-t border-ink/10 bg-ink text-cream">
+    <footer className="border-t border-ink/10 bg-ink text-cream">
       <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-2">
             <span className="flex items-center gap-3">
-              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-saffron text-ink">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path
-                    d="M12 2c2.5 2.8 4 5.6 4 8.2A4 4 0 1 1 8 10.2C8 7.6 9.5 4.8 12 2Z"
-                    fill="currentColor"
-                  />
-                  <circle cx="12" cy="19.5" r="2.2" fill="currentColor" />
-                </svg>
-              </span>
-              <span className="font-display text-lg font-semibold text-paper">
+              <Image src="/logo-rls.svg" alt="" width={44} height={44} className="h-11 w-11" />
+              <span className="font-display text-lg font-bold text-paper">
                 Rajasthani Lok Sansthan
               </span>
             </span>
@@ -33,7 +26,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="font-display text-sm font-semibold uppercase tracking-wider text-saffron-light">
+            <h3 className="text-[0.72rem] font-semibold uppercase tracking-[0.17em] text-saffron-light">
               Explore
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm text-cream/75">
@@ -53,7 +46,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="font-display text-sm font-semibold uppercase tracking-wider text-saffron-light">
+            <h3 className="text-[0.72rem] font-semibold uppercase tracking-[0.17em] text-saffron-light">
               Contact
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm text-cream/75">

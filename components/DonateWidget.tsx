@@ -22,7 +22,7 @@ export default function DonateWidget() {
   );
 
   return (
-    <div className="rounded-3xl border border-ink/10 bg-paper p-6 shadow-lg shadow-ink/5 sm:p-8">
+    <div className="border border-rule bg-paper p-6 sm:p-8">
       <div className="flex rounded-full bg-cream-dark p-1">
         {frequencies.map((f) => (
           <button
@@ -31,7 +31,7 @@ export default function DonateWidget() {
             onClick={() => setFrequency(f)}
             className={`flex-1 rounded-full py-2 text-sm font-semibold transition ${
               frequency === f
-                ? "bg-maroon text-paper shadow-sm"
+                ? "bg-maroon text-paper "
                 : "text-ink-soft hover:text-ink"
             }`}
           >
@@ -49,7 +49,7 @@ export default function DonateWidget() {
               setAmount(a);
               setCustom("");
             }}
-            className={`rounded-xl border px-4 py-3 text-center font-display text-lg font-semibold transition ${
+            className={`border px-4 py-3 text-center font-display text-lg font-semibold transition ${
               !custom && amount === a
                 ? "border-maroon bg-maroon/10 text-maroon"
                 : "border-ink/10 text-ink hover:border-maroon/40"
@@ -64,7 +64,7 @@ export default function DonateWidget() {
         <label className="text-xs font-medium text-ink-soft" htmlFor="custom-amount">
           Or enter a custom amount
         </label>
-        <div className="mt-1.5 flex items-center rounded-xl border border-ink/10 px-4 py-2.5 focus-within:border-maroon/50">
+        <div className="mt-1.5 flex items-center border border-rule px-4 py-2.5 focus-within:border-maroon/50">
           <span className="text-ink-soft">&#8377;</span>
           <input
             id="custom-amount"

@@ -16,4 +16,6 @@ export const img = {
   birthday6: { src: "/images/birthday-celebration-6.jpg", width: 1280, height: 957 },
   birthday7: { src: "/images/birthday-celebration-7.jpg", width: 1280, height: 957 },
   birthday8: { src: "/images/birthday-celebration-8.jpg", width: 1280, height: 957 },
+  founderPortrait: { src: "/images/bharat-ola-portrait.jpg", width: 1304, height: 1600 },
+  founderFormal: { src: "/images/bharat-ola-formal.jpg", width: 1066, height: 1600 },
 } as const;
