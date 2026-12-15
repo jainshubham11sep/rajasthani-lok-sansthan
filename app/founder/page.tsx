@@ -5,7 +5,7 @@ import CTASection from "@/components/CTASection";
 import { img } from "@/lib/images";
 
 export const metadata: Metadata = {
-  title: "Dr. Bharat Ola — Founder",
+  title: "Meet Our Founder — Dr. Bharat Ola",
   description:
     "Dr. Bharat Ola — writer, novelist, literary critic, translator and editor. Sahitya Akademi awardee, National Teachers' Award recipient, and President of Ujaas Special Academy, Nohar.",
 };
@@ -108,7 +108,7 @@ export default function FounderPage() {
             />
             <div>
               <span className="eyebrow block text-saffron-light">
-                Founder &amp; President
+                Meet Our Founder
               </span>
               <h1 className="mt-4 font-display text-4xl font-bold text-paper sm:text-5xl">
                 Dr. Bharat Ola
